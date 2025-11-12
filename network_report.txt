@@ -1,0 +1,54 @@
+Project Report  -  Network Connectivity Troubleshooting Toolkit
+1. Student Details
+Name: Malleswari P
+Course: BCA
+Date: 12-Nov-2025
+
+2. Project Objective
+To troubleshoot and verify network connectivity using Windows commands, identify issues, and document results.
+
+3. Tools Used
+Windows 11
+Command Prompt & PowerShell
+Commands: ipconfig, ping, tracert, nslookup, Test-NetConnection
+Snipping Tool for screenshots
+Notepad for report
+
+4. Steps Performed
+Check Network Configuration: ipconfig /all → Verified IP & DNS.
+Test Internet Connectivity: ping google.com → Internet active.
+Trace Route: tracert google.com → 10 hops, normal latency.
+DNS Resolution: nslookup google.com → Resolved correctly.
+PowerShell Test: Test-NetConnection -ComputerName google.com → Ping & TCP OK.
+
+5. Results Table
+The table summarizes the results of key Windows network troubleshooting commands:
+ipconfig /all – Shows IP address, DNS servers, and network adapter details to verify proper configuration.
+ping google.com – Tests connectivity to an external server by sending data packets; success confirms the internet is working.
+tracert google.com – Displays the route and number of hops packets take to reach the destination, helping identify any latency or routing issues.
+nslookup google.com – Checks if DNS can resolve domain names to IP addresses; successful resolution ensures proper DNS functionality.
+Test-NetConnection google.com – A PowerShell command that tests both ping and TCP connectivity, providing an overall network health check.
+
+6. Folder Structure
+Network-Troubleshooting-Toolkit/
+├── screenshots/
+│   ├── ipconfig.png
+│   ├── ping_google.png
+│   ├── tracert_google.png
+│   ├── nslookup.png
+│   └── test_netconnection.png
+├── reports/
+│   ├── network_report.txt  
+│   └── network_results.xlsx  
+└── README.md
+
+
+8. Learning Outcomes
+Learned practical network troubleshooting commands.
+Verified IP, DNS, and routing configurations.
+Developed reporting and documentation skills for IT support.
+
+9. Conclusion
+The project successfully demonstrated network troubleshooting and documentation.
+The system was fully functional with no connectivity, DNS, or routing issues.
+This exercise strengthens practical IT Helpdesk and Technical Support skills.
